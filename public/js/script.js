@@ -331,8 +331,9 @@ document.addEventListener("DOMContentLoaded", () => {
             strings: [
                 "Web and System Developer",
                 "Designer of Posters and flyers",
-                "Database Administrator",
-                "Network Administrator",
+                "OS installer",
+                "Hardware Troubleshooter",
+                "Content Creator"
                 
             ],
 

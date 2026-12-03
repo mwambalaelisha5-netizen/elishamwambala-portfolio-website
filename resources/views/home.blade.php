@@ -75,7 +75,7 @@
             <p>
                 Welcome to my personal portfolio website.
                 I love creating modern, responsive and beautiful
-                websites and systems using HTML, CSS, JavaScript and PHP.
+                websites and systems using HTML, CSS, JavaScript and Laravel framework.
                 I also have skills in Windows installation, Git &amp; GitHub,
                 and computer hardware troubleshooting.
             </p>
@@ -119,11 +119,10 @@
             <h3>ICT Student</h3>
 
             <p>
-                Hello! My name is Elisha Mwambala. I am an ICT student
-                with skills in web and system development, network configuration,
-                hardware troubleshooting and programming. I enjoy creating beautiful,
+                Hello! My name is Elisha Mwambala. I'm a Finalist  student of Degree in Bachelor of computer science, with skills in web and system development,
+                Hardware troubleshooting, Graphics design and microsoft officers. I enjoy creating beautiful,
                 responsive and user-friendly websites and systems using HTML, CSS,
-                JavaScript, PHP and MySQL.
+                JavaScript, Laravel framework and MySQL.
             </p>
 
             <a href="#skills" class="btn">Read More</a>
@@ -175,9 +174,9 @@
                 </div>
 
                 <div class="skill-card">
-                    <i class="fab fa-react"></i>
-                    <h4>React</h4>
-                    <p>Components, Hooks, Router</p>
+                    <i class="fab fa-PHP"></i>
+                    <h4>PHP</h4>
+                    <p>Laravel framework</p>
                     <div class="skill-bar">
                         <div class="skill-level" style="width: 65%;"></div>
                     </div>
@@ -185,9 +184,9 @@
                 </div>
 
                 <div class="skill-card">
-                    <i class="fab fa-php"></i>
-                    <h4>PHP</h4>
-                    <p>Connecting database</p>
+                    <i class="fab fa-video"></i>
+                    <h4>Digital content creator</h4>
+                    <p>Using canvas and digital devices</p>
                     <div class="skill-bar">
                         <div class="skill-level" style="width: 60%;"></div>
                     </div>
@@ -226,12 +225,12 @@
 
             <div class="project-card">
                 <img src="{{ asset('images/fund.png') }}" alt="Youth Fund System">
-                <h3>Youth Fund System</h3>
+                <h3>Youth Fund Management System</h3>
                 <p>
                     An online system for managing youth contributions using
-                    HTML, CSS, JavaScript, PHP and MySQL.
+                    HTML, CSS, JavaScript, Laravel framework and MySQL.
                 </p>
-                <a href="#" class="btn">View Project</a>
+                {{-- <a href="#" class="btn">View Project</a> --}}
             </div>
 
             <div class="project-card">
@@ -241,17 +240,17 @@
                     A modern responsive personal portfolio website built
                     using HTML, CSS and JavaScript.
                 </p>
-                <a href="#" class="btn">View Project</a>
+                {{-- <a href="#" class="btn">View Project</a> --}}
             </div>
 
             <div class="project-card">
                 <img src="{{ asset('images/payment.jpg') }}" alt="Student Management System">
                 <h3>Student Management System</h3>
                 <p>
-                    A system for managing student records using PHP
+                    A system for managing student records using Laravel framework
                     and MySQL database.
                 </p>
-                <a href="#" class="btn">View Project</a>
+                {{-- <a href="#" class="btn">View Project</a> --}}
             </div>
 
         </div>
@@ -286,7 +285,7 @@
                 <h3>Web Development</h3>
                 <p>
                     I create responsive and modern websites using
-                    HTML, CSS, JavaScript and PHP.
+                    HTML, CSS, JavaScript and Laravel framework.
                 </p>
                 <a href="#contact" class="btn">Hire me</a>
             </div>

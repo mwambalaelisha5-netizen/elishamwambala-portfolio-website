@@ -1,51 +1,52 @@
 :root {
-    /* RANGI ZA KISHAZI (EMERALD & GOLD LUXURY THEME) */
-    --primary: #059669;        /* Emerald Green - Kijani ya kifahari ya Zamaradi */
-    --primary-dark: #047857;   /* Kijani iliyokoza */
-    --secondary: #d97706;     /* Amber Gold - Dhahabu laini kwa ajili ya utofauti maridadi */
+    /* RANGI (EMERALD & GOLD) */
+    --primary: #059669;
+    --primary-dark: #047857;
+    --secondary: #d97706;
 
-    /* LIGHT MODE: Rangi ya lulu iliyofifia (Warm Pearl/Alabaster) - Nzuri sana kwa macho */
+    /* LIGHT MODE */
     --bg: radial-gradient(at 0% 0%, rgba(5, 150, 105, 0.04) 0px, transparent 50%),
           radial-gradient(at 100% 100%, rgba(217, 119, 6, 0.03) 0px, transparent 50%),
           #f7f8f6;
     --bg-size: 100% 100%;
-    
+
     --bg-secondary: #edf0ec;
     --card: #ffffff;
 
-    --text: #0f171c;           /* Charcoal ya giza sana */
+    --text: #0f171c;
     --text-light: #52616b;
 
     --border: rgba(5, 150, 105, 0.08);
     --shadow: 0 10px 35px rgba(5, 150, 105, 0.04);
-    --transition: 0.4s cubic-bezier(0.16, 1, 0.3, 1); /* Transition laini zaidi ya kisasa */
+    --glow: rgba(5, 150, 105, 0.3);
+    --transition: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 body.dark-mode {
-    /* DARK MODE: WEUSI WA DIAMOND (OBSIDIAN) NA MIWANGA YA ZAMARADI */
-    --primary: #10b981;        /* Emerald inayong'aa kwa muonekano maridadi */
+    /* DARK MODE */
+    --primary: #10b981;
     --primary-dark: #059669;
-    --secondary: #fbbf24;      /* Dhahabu inayong'aa (Amber) */
+    --secondary: #fbbf24;
 
-    /* Background ya Obsidian (Rangi ya Makaa yenye ubaridi wa kijani kwa mbali mno) */
     --bg: radial-gradient(at 5% 5%, rgba(16, 185, 129, 0.08) 0px, transparent 45%),
           radial-gradient(at 95% 20%, rgba(251, 191, 36, 0.03) 0px, transparent 40%),
           radial-gradient(at 50% 85%, rgba(4, 120, 87, 0.04) 0px, transparent 50%),
-          #0b0f0e;             /* Obsidian Black yenye mchanganyiko wa siri wa Emerald */
+          #0b0f0e;
     --bg-size: 100% 100%;
 
-    --bg-secondary: #111715;   /* Sehemu za sekondari */
-    --card: #151d1a;           /* Kadi za muundo wa kisasa kabisa (Glow Onyx Effect) */
+    --bg-secondary: #111715;
+    --card: #151d1a;
 
     --text: #f3f4f6;
     --text-light: #9ca3af;
 
-    --border: rgba(16, 185, 129, 0.07); /* Mipaka ya kadi inang'aa kwa mbali sana */
+    --border: rgba(16, 185, 129, 0.07);
     --shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    --glow: rgba(16, 185, 129, 0.3);
 }
 
 /* ===============================
-   RESET & BODY BORESHWA
+   RESET & BODY
    =============================== */
 
 * {
@@ -61,15 +62,13 @@ html {
 
 body {
     font-family: 'Poppins', sans-serif;
-    background: var(--bg); 
+    background: var(--bg);
     background-size: var(--bg-size);
-    background-color: #0b0f0e; 
-    background-attachment: fixed; 
+    background-attachment: fixed;
     color: var(--text);
     line-height: 1.7;
-    transition: background var(--transition), color var(--transition);
+    transition: color var(--transition);
 }
-
 
 img {
     max-width: 100%;
@@ -95,14 +94,14 @@ header {
     left: 0;
     width: 100%;
     z-index: 1000;
-    background: rgba(248, 250, 252, 0.82);
+    background: rgba(247, 248, 246, 0.85);
     backdrop-filter: blur(15px);
     border-bottom: 1px solid var(--border);
     transition: var(--transition);
 }
 
 body.dark-mode header {
-    background: rgba(7, 17, 31, 0.85);
+    background: rgba(11, 15, 14, 0.85);
 }
 
 header.scrolled {
@@ -193,7 +192,7 @@ header.scrolled {
 }
 
 /* ===============================
-   MOBILE MENU
+   MOBILE MENU BUTTON
    =============================== */
 
 .menu-toggle {
@@ -246,11 +245,7 @@ section {
     margin: 12px auto 50px;
 
     border-radius: 10px;
-    background: linear-gradient(
-        90deg,
-        var(--primary),
-        var(--secondary)
-    );
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
 }
 
 span {
@@ -308,8 +303,8 @@ span {
     border: 7px solid var(--primary);
 
     box-shadow:
-        0 0 0 10px rgba(0, 171, 240, 0.08),
-        0 0 50px rgba(0, 171, 240, 0.25);
+        0 0 0 10px rgba(16, 185, 129, 0.08),
+        0 0 50px rgba(16, 185, 129, 0.25);
 
     animation: floating 4s ease-in-out infinite;
 }
@@ -355,7 +350,7 @@ span {
     background: var(--primary);
     color: white;
     transform: translateY(-5px);
-    box-shadow: 0 8px 20px rgba(0, 171, 240, 0.3);
+    box-shadow: 0 8px 20px var(--glow);
 }
 
 /* ===============================
@@ -377,11 +372,7 @@ span {
 
     border-radius: 30px;
 
-    background: linear-gradient(
-        135deg,
-        var(--primary),
-        var(--primary-dark)
-    );
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
 
     color: white;
 
@@ -396,7 +387,7 @@ span {
 
 .btn:hover {
     transform: translateY(-4px);
-    box-shadow: 0 12px 25px rgba(0, 171, 240, 0.3);
+    box-shadow: 0 12px 25px var(--glow);
 }
 
 .btn-contact {
@@ -524,11 +515,7 @@ span {
 
     border-radius: 20px;
 
-    background: linear-gradient(
-        90deg,
-        var(--primary),
-        var(--secondary)
-    );
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
 
     transition: width 1.5s ease;
 }
@@ -687,11 +674,7 @@ span {
 
     font-size: 28px;
 
-    background: linear-gradient(
-        135deg,
-        var(--primary),
-        var(--secondary)
-    );
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
 }
 
 .service-card h3 {
@@ -705,7 +688,7 @@ span {
 }
 
 /* ===============================
-   CONTACT
+   CONTACT (no form)
    =============================== */
 
 .contact {
@@ -717,90 +700,16 @@ span {
     margin-bottom: 50px;
 }
 
-
 .contact-container {
-    max-width: 1000px;
+    max-width: 600px;
     margin: auto;
 
     display: grid;
-    grid-template-columns: 0.8fr 1.2fr;
+    grid-template-columns: 1fr;
 
     gap: 50px;
 }
 
-/* ===============================
-   FORM ALERTS
-   =============================== */
-
-.alert {
-    padding: 15px 18px;
-    margin-bottom: 20px;
-
-    border-radius: 12px;
-
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-
-    font-size: 14px;
-}
-
-.success-alert {
-    background: rgba(16, 185, 129, 0.12);
-    color: #059669;
-    border: 1px solid rgba(16, 185, 129, 0.25);
-}
-
-.error-alert {
-    background: rgba(239, 68, 68, 0.12);
-    color: #dc2626;
-    border: 1px solid rgba(239, 68, 68, 0.25);
-}
-
-.error-alert ul {
-    list-style: none;
-}
-
-.error-alert li {
-    margin-bottom: 3px;
-}
-
-/* ===============================
-   FORM ALERTS
-   =============================== */
-
-.alert {
-    padding: 15px 18px;
-    margin-bottom: 20px;
-
-    border-radius: 12px;
-
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-
-    font-size: 14px;
-}
-
-.success-alert {
-    background: rgba(16, 185, 129, 0.12);
-    color: #059669;
-    border: 1px solid rgba(16, 185, 129, 0.25);
-}
-
-.error-alert {
-    background: rgba(239, 68, 68, 0.12);
-    color: #dc2626;
-    border: 1px solid rgba(239, 68, 68, 0.25);
-}
-
-.error-alert ul {
-    list-style: none;
-}
-
-.error-alert li {
-    margin-bottom: 3px;
-}
 .contact-info {
     padding: 30px;
 
@@ -827,51 +736,17 @@ span {
     color: var(--text-light);
 }
 
-.contact-info i {
-    color: var(--primary);
-    width: 20px;
-}
-
-.contact-container form {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-}
-
-.contact-container input,
-.contact-container textarea {
-    width: 100%;
-
-    padding: 15px 18px;
-
-    border: 1px solid var(--border);
-
-    border-radius: 10px;
-
-    background: var(--card);
-
-    color: var(--text);
-
-    font-family: inherit;
-
-    outline: none;
-
+.contact-info a {
     transition: var(--transition);
 }
 
-.contact-container textarea {
-    resize: vertical;
+.contact-info a:hover {
+    color: var(--primary);
 }
 
-.contact-container input:focus,
-.contact-container textarea:focus {
-    border-color: var(--primary);
-
-    box-shadow: 0 0 0 3px rgba(0, 171, 240, 0.1);
-}
-
-.contact-container button {
-    width: max-content;
+.contact-info i {
+    color: var(--primary);
+    width: 20px;
 }
 
 /* ===============================
@@ -987,10 +862,6 @@ footer {
     .services-container {
         grid-template-columns: repeat(2, 1fr);
     }
-
-    .contact-container {
-        grid-template-columns: 1fr;
-    }
 }
 
 /* ===============================
@@ -1065,15 +936,14 @@ footer {
         padding: 80px 5%;
     }
 
-       .home {
+    .home {
         padding-top: 120px;
-        display: flex;             
+        display: flex;
         flex-direction: column-reverse;
-        align-items: center;       
-        text-align: center;        
-        gap: 30px;                 
+        align-items: center;
+        text-align: center;
+        gap: 30px;
     }
-
 
     .home-content h3 {
         font-size: 20px;
@@ -1114,10 +984,6 @@ footer {
     .buttons .btn {
         width: 90%;
         max-width: 280px;
-    }
-
-    .contact-container button {
-        width: 100%;
     }
 }
 
